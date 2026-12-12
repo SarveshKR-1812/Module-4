@@ -10,9 +10,17 @@ To write a Python program that handles an **IndexError** when trying to access a
    - In the `except` block, catch the error and print a custom message `"You're out of list range"`.
 3. Print the result based on whether the index access succeeds or fails.
 
-## 🧾 Program
-Add code here
+## 🧾 ProgramSuccessfully wrote a Python program that handles an IndexError when trying to access an element beyond the available range of a list.
+list1 = [10, 20, 30, 40]
+try:
+    value = list1[5]
+    print("Accessed value:", value)
+except IndexError:
+    print("You're out of list range")
 
 ## Output
+<img width="426" height="215" alt="image" src="https://github.com/user-attachments/assets/db58925c-9485-47db-822c-0884fa8a27c3" />
+
 
 ## Result
+Successfully wrote a Python program that handles an IndexError when trying to access an element beyond the available range of a list.
